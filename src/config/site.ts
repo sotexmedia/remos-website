@@ -31,8 +31,8 @@ export const site = {
     login: `${appUrl}/login`,
     /** "Book a Demo": a scheduling link, else email, else the contact section. */
     demo: demoUrl,
-    /** "Get Started": the app's sign-up page. */
-    getStarted: clean(process.env.NEXT_PUBLIC_GET_STARTED_URL) || "https://app.remos.media/start",
+    /** Every "Get Started" / sign-up button goes to the app's sign-up page. */
+    getStarted: "https://app.remos.media/start",
     contact: contactEmail ? `mailto:${contactEmail}` : "#contact",
   },
 
