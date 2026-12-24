@@ -10,6 +10,7 @@ import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { More } from "@/components/sections/more";
 import { Pricing } from "@/components/sections/pricing";
+import { Spotlight } from "@/components/sections/spotlight";
 import { SocialProof } from "@/components/sections/proof";
 import { ValueProps } from "@/components/sections/value";
 import { faqs } from "@/config/faq";
@@ -49,6 +50,7 @@ export default function Home() {
         <SocialProof />
         <ValueProps />
         <FeatureShowcase />
+        <Spotlight />
         <More />
         <AiSection />
         <HowItWorks />

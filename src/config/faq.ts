@@ -38,6 +38,10 @@ export const faqs = [
     a: "Yes. Every delivered shoot gets a property website, in a branded version and an unbranded one for the MLS. On Team and Studio, Marketing Studio writes the listing's headline, MLS description, social posts and email from the photos, in English and Spanish, and the script writer drafts listing videos and social reels in your own house style.",
   },
   {
+    q: "Do I still need Slack or Loom?",
+    a: "Most teams won't. Rem.os has a team chat with channels, direct messages, threads, @mentions and file sharing for your office, photographers and editors, and clients never see it. It also records your screen with a camera bubble and shares it as a link, and on Team and Studio it writes the transcript and summary and can turn a recording into an SOP or how-to guide.",
+  },
+  {
     q: "Can I use Rem.os with ChatGPT, Claude or other AI tools?",
     a: "Yes, on the Studio plan. Rem.os connects to any AI assistant that supports the Model Context Protocol, including Claude, ChatGPT and Cursor. Create a key in Settings, paste the connector link into your assistant, and ask it to check availability, book or reschedule shoots, look up clients or track invoices. Keys can be read-only, can be revoked any time, and every change is logged. Automation tools like n8n, Zapier and Make can use the same actions through the REST API. There's also an assistant built into Rem.os, which you can talk to out loud.",
   },

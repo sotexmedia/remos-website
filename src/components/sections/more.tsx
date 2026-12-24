@@ -1,12 +1,12 @@
 import {
+  AtSign,
   Clapperboard,
+  Gift,
   Globe,
-  Megaphone,
   MessageSquareText,
   MessagesSquare,
   MonitorPlay,
   Ruler,
-  ScreenShare,
   ShoppingBag,
   SlidersHorizontal,
   Store,
@@ -26,22 +26,10 @@ const TOOLS: { icon: LucideIcon; title: string; body: string; plan?: string }[] 
     body: "A website for every listing, branded with the agent or unbranded for the MLS. 3D tours play right on the page, and it goes live once the order is delivered and paid.",
   },
   {
-    icon: Megaphone,
-    title: "Marketing Studio",
-    body: "Listing copy written from the photos: headline, MLS description, Instagram, Facebook, TikTok and LinkedIn posts, and an email. In English and in Spanish.",
-    plan: "Team",
-  },
-  {
     icon: Clapperboard,
     title: "Video and reel scripts",
     body: "Listing videos and social reels written in your house style and tone, from a few questions. Chat with the writer to change any part.",
     plan: "Team",
-  },
-  {
-    icon: ScreenShare,
-    title: "Screen recordings",
-    body: "Record your screen with a camera bubble and share a link. Get a transcript, summary and chapters, then turn it into an SOP, how-to guide, notes or email.",
-    plan: "Transcripts on Team",
   },
   {
     icon: WandSparkles,
@@ -79,6 +67,18 @@ const TOOLS: { icon: LucideIcon; title: string; body: string; plan?: string }[] 
     body: "Sell photos and video of the areas you cover, one at a time or in packs, on their own pages and on the download page of shoots nearby.",
   },
   {
+    icon: Gift,
+    title: "Referral program",
+    body: "Every client gets a code and a share link. Friends get a discount on their shoot, and the referrer earns account credit once it's done.",
+    plan: "Team",
+  },
+  {
+    icon: AtSign,
+    title: "Your own web address and email",
+    body: "Booking pages, galleries and invoices on your own address, like book.youragency.com, and emails sent from your own domain.",
+    plan: "Studio",
+  },
+  {
     icon: MessagesSquare,
     title: "Live chat and announcements",
     body: "Put your GoHighLevel chat widget on your client pages, and show a bar with news or a heads-up on your booking pages or for your team.",
@@ -87,12 +87,12 @@ const TOOLS: { icon: LucideIcon; title: string; body: string; plan?: string }[] 
 
 export function More() {
   return (
-    <section id="marketing" className="relative border-t border-border/50 py-24 sm:py-32">
+    <section id="more" className="relative border-t border-border/50 py-24 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Beyond the shoot"
-          title="Marketing, editing and more. Built in."
-          body="The tools you'd otherwise pay for one by one: websites, listing copy, scripts, AI retouching, recordings and new ways to earn from every shoot."
+          title="And a lot more, built in."
+          body="Websites, scripts, AI retouching, editing and new ways to earn from every shoot."
         />
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {TOOLS.map(({ icon: Icon, title, body, plan }, i) => (
