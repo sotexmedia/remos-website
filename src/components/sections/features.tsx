@@ -26,8 +26,8 @@ const FEATURES = [
     id: "booking",
     label: "Online Booking",
     title: "Make booking effortless.",
-    body: "Agents choose a package or individual services, see the live price with travel fees, referral codes and repeat-client discounts already applied, and pick a time your team can actually make.",
-    points: ["Live prices, no quotes back and forth", "Only times that fit your team's real day", "Private order pages with an agent's own prices"],
+    body: "A booking page with your work and Google reviews up front. Agents pick a package or individual services, add the popular extras that go with it, see the live price with travel fees and discounts applied, and choose from your next openings.",
+    points: ["Live prices, no quotes back and forth", "Popular add-ons suggested with each package", "Only times that fit your team's real day", "Private order pages with an agent's own prices"],
     visual: (
       <ScaleBox width={540} height={560}>
         <div className="flex h-full items-start justify-center gap-6 pt-2">

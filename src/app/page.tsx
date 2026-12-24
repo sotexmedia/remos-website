@@ -8,10 +8,12 @@ import { Footer } from "@/components/sections/footer";
 import { Header } from "@/components/sections/header";
 import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
+import { More } from "@/components/sections/more";
 import { Pricing } from "@/components/sections/pricing";
 import { SocialProof } from "@/components/sections/proof";
 import { ValueProps } from "@/components/sections/value";
 import { faqs } from "@/config/faq";
+import { plans } from "@/config/pricing";
 import { site } from "@/config/site";
 
 export default function Home() {
@@ -24,6 +26,7 @@ export default function Home() {
       operatingSystem: "Web",
       description: site.description,
       url: site.url,
+      offers: plans.map((p) => ({ "@type": "Offer", name: p.name, price: p.monthly, priceCurrency: "USD" })),
     },
     {
       "@context": "https://schema.org",
@@ -46,6 +49,7 @@ export default function Home() {
         <SocialProof />
         <ValueProps />
         <FeatureShowcase />
+        <More />
         <AiSection />
         <HowItWorks />
         <Devices />

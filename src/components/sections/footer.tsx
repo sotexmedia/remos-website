@@ -27,6 +27,7 @@ export function Footer() {
       links: [
         { label: "Overview", href: "/#product" },
         { label: "Features", href: "/#features" },
+        { label: "Marketing", href: "/#marketing" },
         { label: "AI", href: "/#ai" },
         { label: "Solutions", href: "/#solutions" },
         { label: "Pricing", href: "/#pricing" },

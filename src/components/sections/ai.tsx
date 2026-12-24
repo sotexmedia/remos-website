@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  AudioLines,
   ArrowUp,
   CalendarClock,
   CalendarSearch,
@@ -138,6 +139,7 @@ export function AiSection() {
                   </li>
                 ))}
               </ol>
+              <p className="mt-4 text-sm text-fg-muted">The AI connector, API and webhooks are part of the Studio plan, and of every free trial.</p>
             </Reveal>
           </div>
 
@@ -170,8 +172,21 @@ export function AiSection() {
           </div>
         </div>
 
-        <div className="mt-6 grid gap-4 lg:grid-cols-[1.2fr_1fr]">
-          <Reveal className="flex flex-col justify-center rounded-2xl border border-border/70 bg-card/40 p-6 sm:p-8">
+        <div className="mt-6 grid gap-4 lg:grid-cols-3">
+          <Reveal className="flex flex-col rounded-2xl border border-violet/30 bg-violet/[0.06] p-6 sm:p-8">
+            <div className="flex items-center gap-3">
+              <span className="flex size-9 items-center justify-center rounded-lg bg-violet/12 text-violet">
+                <AudioLines className="size-4" />
+              </span>
+              <h4 className="font-semibold">An assistant built in</h4>
+            </div>
+            <p className="mt-3 leading-relaxed text-fg-muted">
+              No AI of your own? Rem.os has an assistant on every page of your office. Type, dictate or switch to talk mode and
+              have a conversation out loud, in one of twelve natural voices. Give it your own name and picture, and rules to follow.
+            </p>
+            <p className="mt-4 text-xs font-medium text-violet">Studio plan</p>
+          </Reveal>
+          <Reveal delay={0.04} className="flex flex-col rounded-2xl border border-border/70 bg-card/40 p-6 sm:p-8">
             <div className="flex items-center gap-3">
               <span className="flex size-9 items-center justify-center rounded-lg bg-accent/12 text-accent-hover">
                 <Workflow className="size-4" />

@@ -1,18 +1,14 @@
-// Pricing plans. Prices and inclusions are NOT final: until they are, every
-// plan shows "Contact us" and the inclusions below are the capabilities
-// Rem.os has today, not plan limits.
-//
-// To publish prices: set `monthly` / `yearly` (numbers, per month) on each
-// plan. The monthly/yearly toggle appears as soon as any plan has both.
+// Rem.os plans, as the app sells them (remos: src/lib/domain/plans.ts and
+// docs/SYSTEM.md section 23). Keep these in step with the app when a price
+// or plan changes.
 
 export type Plan = {
   name: string;
   audience: string;
-  /** Price per month, or null for "Contact us". */
-  monthly: number | null;
-  /** Price per month when billed yearly, or null. */
-  yearly: number | null;
-  cta: string;
+  /** Price per month in US dollars. */
+  monthly: number;
+  /** How many listings a month are included. */
+  listings: string;
   /** Highlights the plan. */
   featured?: boolean;
   /** Optional label over a plan, e.g. "Most popular". Only use once it's true. */
@@ -20,49 +16,49 @@ export type Plan = {
   features: string[];
 };
 
-export const pricingIsPlaceholder = true;
+/** Every plan starts with this, with everything included and no card. */
+export const TRIAL_DAYS = 30;
 
 export const plans: Plan[] = [
   {
     name: "Solo",
-    audience: "For the independent photographer",
-    monthly: null,
-    yearly: null,
-    cta: "Get Started",
+    audience: "Everything to run your shoots.",
+    monthly: 79,
+    listings: "30 listings a month, then $10 each",
     features: [
-      "Online booking with live prices",
-      "Scheduling with real drive times",
-      "Branded delivery and pay-to-download",
-      "Invoices and card payments",
+      "Online booking pages",
+      "Scheduling and photographer app",
+      "Delivery galleries and invoices",
+      "Card payments, texts and emails",
+      "Property websites",
     ],
   },
   {
     name: "Team",
-    audience: "For growing media teams",
-    monthly: null,
-    yearly: null,
-    cta: "Get Started",
+    audience: "For a busy crew.",
+    monthly: 197,
+    listings: "Unlimited listings",
     featured: true,
     features: [
       "Everything in Solo",
-      "Multiple photographers and editors",
-      "Service areas and travel fees",
-      "Photographer mobile portal and texting",
-      "Editor task workspace",
+      "Marketing Studio: listing copy in English and Spanish",
+      "Video and reel scripts, with a writer to chat with",
+      "Recording transcripts, summaries and documents",
+      "Referral program",
+      "Reports: pay, profit, clients",
     ],
   },
   {
-    name: "Company",
-    audience: "For established media companies",
-    monthly: null,
-    yearly: null,
-    cta: "Talk to us",
+    name: "Studio",
+    audience: "Your brand, connected to everything.",
+    monthly: 349,
+    listings: "Unlimited listings",
     features: [
       "Everything in Team",
-      "Custom order pages per client",
-      "Business metrics and reporting",
-      "API and AI assistant connection",
-      "CRM workflows through webhooks",
+      "AI assistant for your office, with a voice",
+      "API and AI connector",
+      "Webhooks to your CRM",
+      "Emails and web address on your own domain",
     ],
   },
 ];

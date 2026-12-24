@@ -30,11 +30,19 @@ export const faqs = [
     a: "Yes. Rem.os creates numbered invoices with your logo and terms, takes card payments through Stripe, tracks what's paid and owed, and sends reminders for overdue invoices.",
   },
   {
+    q: "How much does Rem.os cost?",
+    a: "Solo is $79 a month with 30 listings included, then $10 for each extra listing. Team is $197 a month and Studio is $349 a month, both with unlimited listings. A listing counts once, the first time its order is delivered. Every plan starts with a 30-day free trial with everything included, and no card is needed.",
+  },
+  {
+    q: "Does Rem.os help with marketing, not just delivery?",
+    a: "Yes. Every delivered shoot gets a property website, in a branded version and an unbranded one for the MLS. On Team and Studio, Marketing Studio writes the listing's headline, MLS description, social posts and email from the photos, in English and Spanish, and the script writer drafts listing videos and social reels in your own house style.",
+  },
+  {
     q: "Can I use Rem.os with ChatGPT, Claude or other AI tools?",
-    a: "Yes. Rem.os connects to any AI assistant that supports the Model Context Protocol, including Claude, ChatGPT and Cursor. Create a key in Settings, paste the connector link into your assistant, and ask it to check availability, book or reschedule shoots, look up clients or track invoices. Keys can be read-only, can be revoked any time, and every change is logged. Automation tools like n8n, Zapier and Make can use the same actions through the REST API.",
+    a: "Yes, on the Studio plan. Rem.os connects to any AI assistant that supports the Model Context Protocol, including Claude, ChatGPT and Cursor. Create a key in Settings, paste the connector link into your assistant, and ask it to check availability, book or reschedule shoots, look up clients or track invoices. Keys can be read-only, can be revoked any time, and every change is logged. Automation tools like n8n, Zapier and Make can use the same actions through the REST API. There's also an assistant built into Rem.os, which you can talk to out loud.",
   },
   {
     q: "How do I get started?",
-    a: "Click Get Started to create your account, then add your services and team and share your booking page. Prefer a walkthrough first? Book a demo and we'll show you how Rem.os would work for your business.",
+    a: "Click Get Started to start your 30-day free trial, then add your services and team and share your booking page. Prefer a walkthrough first? Book a demo and we'll show you how Rem.os would work for your business.",
   },
 ];

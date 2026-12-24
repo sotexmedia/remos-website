@@ -48,7 +48,7 @@ export function Header() {
           <img src="/remos-logo-horizontal.svg" alt={site.name} width={160} height={23} className="h-[22px] w-auto" />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           {nav.map((item) => (
             <a key={item.href} href={item.href} className="rounded-md px-3 py-2 text-sm text-fg-muted transition-colors hover:text-fg">
               {item.label}
@@ -56,7 +56,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2 lg:flex">
+        <div className="hidden items-center gap-2 xl:flex">
           {site.links.login && (
             <Button href={site.links.login} variant="ghost">
               Log In
@@ -74,7 +74,7 @@ export function Header() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
-          className="-mr-2 flex size-10 items-center justify-center rounded-lg text-fg lg:hidden"
+          className="-mr-2 flex size-10 items-center justify-center rounded-lg text-fg xl:hidden"
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
@@ -88,7 +88,7 @@ export function Header() {
             animate={{ opacity: 1, height: "calc(100dvh - 4rem)" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.35, ease }}
-            className="overflow-y-auto border-t border-border/60 bg-night lg:hidden"
+            className="overflow-y-auto border-t border-border/60 bg-night xl:hidden"
           >
             <Container className="flex flex-col py-6">
               <nav aria-label="Mobile" className="flex flex-col">
