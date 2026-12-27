@@ -51,7 +51,7 @@ const FEATURES = [
     title: "Your team's schedule, perfectly organized.",
     body: "Rem.os fits every shoot into each photographer's real day: their home base, working hours and Google Maps drive times. When a booking doesn't fit, you see exactly why, in plain English.",
     points: ["Day view by photographer, with one-tap routes", "Service areas decide who covers each address", "Shoots sync to your photographers' Google Calendars"],
-    visual: <ScreenVisual><ScheduleMockup /></ScreenVisual>,
+    visual: <ScreenVisual scene><ScheduleMockup /></ScreenVisual>,
   },
   {
     id: "orders",
@@ -59,7 +59,7 @@ const FEATURES = [
     title: "Every project. Every stage. One clear view.",
     body: "Each order moves from Requested to Scheduled, Editing and Delivered, with its services, files, team chat and complete history in one place. Filter by stage to see exactly what needs you.",
     points: ["Add or remove services and the invoice follows", "Every change logged, with who made it", "Each step can trigger your CRM workflows"],
-    visual: <ScreenVisual><OrdersMockup /></ScreenVisual>,
+    visual: <ScreenVisual scene><OrdersMockup /></ScreenVisual>,
   },
   {
     id: "clients",
@@ -67,7 +67,7 @@ const FEATURES = [
     title: "Build stronger relationships with every client.",
     body: "Every client has a profile with their orders, invoices, what they've paid and owe, and account credit. Clients get their own portal with every order, upcoming shoot and balance due.",
     points: ["A client portal for every agent", "Custom pricing and order pages per client", "Referral codes and account credit"],
-    visual: <ScreenVisual><ClientMockup /></ScreenVisual>,
+    visual: <ScreenVisual scene><ClientMockup /></ScreenVisual>,
   },
   {
     id: "delivery",
@@ -91,7 +91,7 @@ const FEATURES = [
     title: "Keep everyone working in sync.",
     body: "Photographers get a mobile portal with today's shoots, directions, access notes and uploads straight from their phone. Editors get tasks with the files they need, and nothing they don't.",
     points: ["“On my way” texts to clients, with an ETA", "A team chat on every shoot", "Roles keep prices and client details private"],
-    visual: <ScreenVisual><TeamMockup /></ScreenVisual>,
+    visual: <ScreenVisual scene><TeamMockup /></ScreenVisual>,
   },
   {
     id: "insights",
@@ -99,12 +99,12 @@ const FEATURES = [
     title: "Understand your business at a glance.",
     body: "See payments collected, shoots and average revenue per shoot, month by month across the last year, alongside a dashboard of what needs your attention today.",
     points: ["Revenue and shoot trends by month", "Month-over-month change", "Dashboard numbers link to the orders behind them"],
-    visual: <ScreenVisual><ReportsMockup /></ScreenVisual>,
+    visual: <ScreenVisual scene><ReportsMockup /></ScreenVisual>,
   },
 ];
 
-function ScreenVisual({ children }: { children: React.ReactNode }) {
-  return <BrowserFrame>{children}</BrowserFrame>;
+function ScreenVisual({ scene, children }: { scene?: boolean; children: React.ReactNode }) {
+  return <BrowserFrame scene={scene}>{children}</BrowserFrame>;
 }
 
 export function FeatureShowcase() {

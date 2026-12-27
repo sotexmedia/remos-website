@@ -10,7 +10,7 @@ import { Avatar, Photo } from "./bits";
 export function ChatMockup() {
   return (
     <div className="flex h-[440px] text-[11px] @xl:h-[480px]">
-      <aside className="hidden w-44 shrink-0 flex-col border-r border-border/70 bg-[#0a1a30] p-3 @xl:flex">
+      <aside className="glass-chrome m-2.5 mr-0 hidden w-44 shrink-0 flex-col rounded-2xl p-3 @xl:flex">
         <p className="px-1.5 text-[10px] font-medium uppercase tracking-wider text-fg-muted/70">Channels</p>
         <ul className="mt-2 space-y-0.5">
           {[
@@ -23,7 +23,7 @@ export function ChatMockup() {
               key={name as string}
               className={cn(
                 "flex items-center gap-1.5 rounded-md px-1.5 py-1",
-                name === "shoots-today" ? "bg-accent/15 text-fg" : "text-fg-muted",
+                name === "shoots-today" ? "glass-active text-white" : "text-slate-200/80",
               )}
             >
               {priv ? <Lock className="size-3" /> : <Hash className="size-3" />}
@@ -38,7 +38,7 @@ export function ChatMockup() {
             <li key={n} className="flex items-center gap-2 px-1.5 text-fg-muted">
               <span className="relative">
                 <Avatar name={n} className="size-5 text-[8px]" />
-                {i < 2 && <span className="absolute -bottom-0.5 -right-0.5 size-2 rounded-full border border-[#0a1a30] bg-ok" />}
+                {i < 2 && <span className="absolute -bottom-0.5 -right-0.5 size-2 rounded-full border border-[#16223a] bg-ok" />}
               </span>
               <span className="truncate">{n}</span>
             </li>
@@ -47,7 +47,7 @@ export function ChatMockup() {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <div className="flex items-center justify-between border-b border-border/70 px-4 py-2.5">
+        <div className="flex items-center justify-between border-b border-white/[0.08] px-4 py-2.5">
           <div>
             <p className="flex items-center gap-1 font-medium text-fg">
               <Hash className="size-3.5 text-fg-muted" /> shoots-today
@@ -76,7 +76,7 @@ export function ChatMockup() {
           </Message>
         </div>
 
-        <div className="m-3 mt-0 flex items-center gap-2 rounded-lg border border-border/80 bg-card/60 px-3 py-2 text-fg-muted">
+        <div className="m-3 mt-0 flex items-center gap-2 rounded-lg glass-card border px-3 py-2 text-fg-muted">
           <Paperclip className="size-3.5" />
           <span className="flex-1 truncate">Message #shoots-today</span>
           <Smile className="size-3.5" />
@@ -104,7 +104,7 @@ function Reactions({ items }: { items: [string, number][] }) {
   return (
     <div className="mt-1.5 flex gap-1">
       {items.map(([e, n]) => (
-        <span key={e} className="rounded-full border border-border/80 bg-card/60 px-1.5 py-0.5 text-[10px]">
+        <span key={e} className="rounded-full glass-card border px-1.5 py-0.5 text-[10px]">
           {e} <span className="text-fg-muted">{n}</span>
         </span>
       ))}
@@ -162,7 +162,7 @@ export function RecordingMockup() {
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
           {["❤️ 4", "👍 6", "👏 2"].map((r) => (
-            <span key={r} className="rounded-full border border-border/80 bg-card/60 px-2 py-0.5 text-[10px]">
+            <span key={r} className="rounded-full glass-card border px-2 py-0.5 text-[10px]">
               {r}
             </span>
           ))}
@@ -171,13 +171,13 @@ export function RecordingMockup() {
       </div>
 
       <div className="space-y-3">
-        <div className="rounded-lg border border-border/80 bg-card/70 p-3">
+        <div className="glass-card rounded-xl border p-3">
           <p className="text-[10px] font-medium uppercase tracking-wider text-violet">Summary</p>
           <p className="mt-1.5 leading-relaxed text-fg/85">
             How to deliver a shoot: open the order, upload the edited photos, check the property website and send the delivery.
           </p>
         </div>
-        <div className="rounded-lg border border-border/80 bg-card/70 p-3">
+        <div className="glass-card rounded-xl border p-3">
           <p className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">Chapters</p>
           <ul className="mt-1.5 space-y-1">
             {CHAPTERS.map(([t, c]) => (
@@ -253,7 +253,7 @@ export function MarketingMockup() {
           </div>
         </div>
 
-        <div className="rounded-lg border border-border/80 bg-card/70 p-3">
+        <div className="glass-card rounded-xl border p-3">
           <div className="flex items-center justify-between">
             <span className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">Instagram</span>
             <span className="text-[10px] text-accent-hover">Copy</span>
@@ -271,7 +271,7 @@ export function MarketingMockup() {
 
 function Copy({ label, meta, children }: { label: string; meta?: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-lg border border-border/80 bg-card/70 p-3">
+    <div className="glass-card rounded-xl border p-3">
       <div className="flex items-center justify-between">
         <span className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">{label}</span>
         <span className="text-[10px] text-fg-muted/70">{meta ?? <span className="text-accent-hover">Copy</span>}</span>

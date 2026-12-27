@@ -67,3 +67,50 @@
     linear-gradient(to bottom, #ffffff08 1px, transparent 1px);
   background-size: 64px 64px;
 }
+
+/* ---------- Rem.os "liquid glass", as the app draws it ----------
+   The team's screens sit on soft light (glass-scene); the sidebar and top
+   bars are dark frosted glass (glass-chrome); cards are panes of glass
+   (glass-card). Mirrors remos: src/app/globals.css. */
+@utility glass-scene {
+  isolation: isolate;
+  background:
+    radial-gradient(30rem 24rem at -4% -4%, rgb(67 139 255 / 0.42), transparent 72%),
+    radial-gradient(22rem 22rem at 4% 52%, rgb(112 170 255 / 0.2), transparent 72%),
+    radial-gradient(30rem 24rem at 0% 104%, rgb(20 184 166 / 0.32), transparent 72%),
+    radial-gradient(38rem 22rem at 104% -10%, rgb(112 170 255 / 0.14), transparent 70%),
+    #0a1628;
+}
+
+@utility glass-chrome {
+  color: white;
+  background:
+    linear-gradient(160deg, rgb(255 255 255 / 0.13), rgb(255 255 255 / 0.02) 34%, transparent 60%),
+    rgb(9 15 30 / 0.44);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    inset 0 1px 0 rgb(255 255 255 / 0.28),
+    inset 1px 0 0 rgb(255 255 255 / 0.08),
+    0 12px 32px -12px rgb(0 0 0 / 0.5);
+}
+
+@utility glass-active {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.18), rgb(255 255 255 / 0.09));
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    inset 0 1px 0 rgb(255 255 255 / 0.22);
+}
+
+@utility glass-card {
+  border-color: rgb(248 250 252 / 0.11);
+  background:
+    linear-gradient(160deg, rgb(255 255 255 / 0.07), transparent 42%),
+    rgb(16 37 64 / 0.62);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.1),
+    0 10px 28px -18px rgb(0 0 0 / 0.45);
+}

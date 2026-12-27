@@ -34,14 +34,14 @@ export function Devices() {
           <ScaleBox width={1200} height={760}>
             <div className="relative h-full w-full">
               <motion.div {...rise(0)} className="absolute left-[110px] top-0 w-[900px]">
-                <BrowserFrame>
+                <BrowserFrame scene>
                   <DashboardMockup />
                 </BrowserFrame>
               </motion.div>
 
               <motion.div {...rise(0.15)} className="absolute bottom-0 left-0 w-[520px]">
                 <TabletFrame>
-                  <div className="h-[330px] overflow-hidden">
+                  <div className="glass-scene h-[330px] overflow-hidden">
                     <ScheduleMockup />
                   </div>
                 </TabletFrame>

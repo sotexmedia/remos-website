@@ -420,7 +420,7 @@ export function TeamMockup() {
         <span className="rounded-md border border-border px-2 py-1 text-[10px] text-fg-muted">Invite</span>
       </div>
       {team.map((m) => (
-        <div key={m.name} className="flex items-center gap-3 rounded-lg border border-border/80 bg-card/70 p-3">
+        <div key={m.name} className="flex items-center gap-3 glass-card rounded-xl border p-3">
           <Avatar name={m.name} className="size-8 text-[10px]" />
           <div className="min-w-0 flex-1">
             <p className="text-[12px] font-medium">{m.name}</p>

@@ -34,7 +34,7 @@ const SPOTLIGHTS: {
       "A separate chat on every shoot for the people working on it",
     ],
     visual: (
-      <BrowserFrame url="Rem.os · Chat">
+      <BrowserFrame url="Rem.os · Chat" scene>
         <ChatMockup />
       </BrowserFrame>
     ),
@@ -55,7 +55,7 @@ const SPOTLIGHTS: {
     ],
     visual: (
       <div className="relative">
-        <BrowserFrame url="Rem.os · Recordings">
+        <BrowserFrame url="Rem.os · Recordings" scene>
           <RecordingMockup />
         </BrowserFrame>
         <div className="absolute -bottom-9 right-6 hidden sm:block">
@@ -79,7 +79,7 @@ const SPOTLIGHTS: {
       "Free on every delivered shoot, for you and your agents",
     ],
     visual: (
-      <BrowserFrame url="Rem.os · Marketing">
+      <BrowserFrame url="Rem.os · Marketing" scene>
         <MarketingMockup />
       </BrowserFrame>
     ),

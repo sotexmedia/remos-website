@@ -15,7 +15,7 @@ import {
   Users,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { Avatar, Bars, Kpi, Panel, StatusPill, type Status } from "./bits";
+import { Avatar, Bars, Kpi, Panel, Photo, StatusPill, type Status } from "./bits";
 
 // The admin dashboard, modelled on the real Rem.os navigation and screens,
 // filled with sample data.
@@ -37,7 +37,7 @@ const NAV = [
 
 export function Sidebar({ compact, className }: { compact?: boolean; className?: string }) {
   return (
-    <aside className={cn("flex shrink-0 flex-col border-r border-border/70 bg-[#081830] py-3", compact ? "w-12 items-center" : "w-40 px-2.5", className)}>
+    <aside className={cn("glass-chrome m-2.5 mr-0 flex shrink-0 flex-col rounded-2xl py-3", compact ? "w-12 items-center" : "w-40 px-2", className)}>
       <div className={cn("mb-4 flex items-center gap-2", compact ? "justify-center" : "px-1.5")}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/remos-mark.svg" alt="" className="size-5" />
@@ -48,12 +48,12 @@ export function Sidebar({ compact, className }: { compact?: boolean; className?:
           <span
             key={label}
             className={cn(
-              "flex items-center gap-2 rounded-md text-[11px]",
+              "flex items-center gap-2 rounded-lg text-[11px]",
               compact ? "size-8 justify-center" : "px-2 py-1.5",
-              active ? "bg-accent/15 text-fg" : "text-fg-muted",
+              active ? "glass-active font-medium text-white" : "text-slate-200/80",
             )}
           >
-            <Icon className={cn("size-3.5", active && "text-accent-hover")} />
+            <Icon className="size-3.5 opacity-80" />
             {!compact && label}
           </span>
         ))}
@@ -77,23 +77,35 @@ const ORDERS: { addr: string; client: string; amount: string; status: Status }[]
 
 export function DashboardMockup() {
   return (
-    <div className="flex h-[560px] text-left @xl:h-[600px]">
+    <div className="relative isolate flex h-[560px] overflow-hidden text-left @xl:h-[600px]">
+      {/* One of the business's own photos behind the whole dashboard, under a veil. */}
+      <div aria-hidden className="absolute inset-0 -z-10">
+        <Photo variant={0} className="size-full" />
+        <div className="absolute inset-0 bg-gradient-to-b from-night/70 via-night/45 to-night/55" />
+      </div>
       <Sidebar className="hidden @2xl:flex" />
       <Sidebar compact className="hidden @xl:flex @2xl:hidden" />
       <div className="min-w-0 flex-1 overflow-hidden">
-        <div className="flex h-11 items-center justify-between border-b border-border/70 px-4">
-          <div>
-            <p className="text-[13px] font-semibold tracking-tight">Good morning, Alex</p>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="hidden h-6 w-40 items-center gap-1.5 rounded-md border border-border/80 bg-card/60 px-2 text-[10px] text-fg-muted @4xl:flex">
-              <Search className="size-3" /> Search orders, clients…
-            </span>
+        <div className="glass-chrome m-2.5 flex h-10 items-center justify-between rounded-2xl px-3">
+          <span className="flex h-6 w-44 items-center gap-1.5 rounded-lg border border-white/12 bg-white/[0.08] px-2 text-[10px] text-slate-300">
+            <Search className="size-3" /> Search
+          </span>
+          <div className="flex items-center gap-2.5">
+            <MessageSquare className="size-3.5 text-slate-300" />
             <span className="relative">
-              <Bell className="size-4 text-fg-muted" />
+              <Bell className="size-3.5 text-slate-300" />
               <span className="absolute -right-0.5 -top-0.5 size-1.5 rounded-full bg-accent" />
             </span>
             <Avatar name="Alex Morgan" />
+          </div>
+        </div>
+
+        <div className="px-4 pb-1 pt-2 @xl:px-5">
+          <p className="text-[20px] font-medium tracking-tight text-white @xl:text-[24px]">Thursday, October 9</p>
+          <p className="mt-0.5 text-[11px] text-slate-200/85">4 shoots today · 2 tomorrow</p>
+          <div className="mt-2.5 flex gap-1.5">
+            <span className="rounded-lg bg-accent px-2.5 py-1 text-[10px] font-medium text-white">New order</span>
+            <span className="glass-card rounded-lg border px-2.5 py-1 text-[10px] text-fg">Schedule</span>
           </div>
         </div>
 

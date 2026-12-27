@@ -1,7 +1,18 @@
 import { cn } from "@/lib/cn";
 
 /** A desktop browser window around a product view. */
-export function BrowserFrame({ url = "Rem.os", className, children }: { url?: string; className?: string; children: React.ReactNode }) {
+export function BrowserFrame({
+  url = "Rem.os",
+  scene = false,
+  className,
+  children,
+}: {
+  url?: string;
+  /** The team's screens sit on the app's soft light; clients' pages don't. */
+  scene?: boolean;
+  className?: string;
+  children: React.ReactNode;
+}) {
   return (
     <div
       className={cn(
@@ -18,7 +29,7 @@ export function BrowserFrame({ url = "Rem.os", className, children }: { url?: st
         </div>
         <span className="w-12" />
       </div>
-      <div className="@container">{children}</div>
+      <div className={cn("@container", scene && "glass-scene")}>{children}</div>
     </div>
   );
 }

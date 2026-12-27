@@ -22,9 +22,9 @@ export function StatusPill({ status, className }: { status: Status; className?: 
 
 export function Panel({ title, action, className, children }: { title?: string; action?: string; className?: string; children: React.ReactNode }) {
   return (
-    <div className={cn("rounded-lg border border-border/80 bg-card/70", className)}>
+    <div className={cn("glass-card rounded-xl border", className)}>
       {title && (
-        <div className="flex items-center justify-between border-b border-border/70 px-3 py-2">
+        <div className="flex items-center justify-between border-b border-white/[0.08] px-3 py-2">
           <span className="text-[11px] font-medium text-fg">{title}</span>
           {action && <span className="text-[10px] text-fg-muted">{action}</span>}
         </div>
@@ -36,7 +36,7 @@ export function Panel({ title, action, className, children }: { title?: string; 
 
 export function Kpi({ label, value, delta, className }: { label: string; value: string; delta?: string; className?: string }) {
   return (
-    <div className={cn("rounded-lg border border-border/80 bg-card/70 px-3 py-2.5", className)}>
+    <div className={cn("glass-card rounded-xl border px-3 py-2.5", className)}>
       <p className="text-[10px] text-fg-muted">{label}</p>
       <p className="mt-0.5 text-[15px] font-semibold tracking-tight text-fg">{value}</p>
       {delta && <p className="mt-0.5 text-[10px] text-ok">{delta}</p>}
