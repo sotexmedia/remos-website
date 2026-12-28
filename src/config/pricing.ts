@@ -24,7 +24,7 @@ export const plans: Plan[] = [
     name: "Solo",
     audience: "Everything to run your shoots.",
     monthly: 79,
-    listings: "30 listings a month, then $10 each",
+    listings: "30 listings a month, then $5 each",
     features: [
       "Online booking pages",
       "Scheduling and photographer app",

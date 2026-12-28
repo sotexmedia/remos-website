@@ -31,7 +31,7 @@ export const faqs = [
   },
   {
     q: "How much does Rem.os cost?",
-    a: "Solo is $79 a month with 30 listings included, then $10 for each extra listing. Team is $197 a month and Studio is $349 a month, both with unlimited listings. A listing counts once, the first time its order is delivered. Every plan starts with a 30-day free trial with everything included, and no card is needed.",
+    a: "Solo is $79 a month with 30 listings included, then $5 for each extra listing. Team is $197 a month and Studio is $349 a month, both with unlimited listings. A listing counts once, the first time its order is delivered. Every plan starts with a 30-day free trial with everything included, and no card is needed.",
   },
   {
     q: "Does Rem.os help with marketing, not just delivery?",
