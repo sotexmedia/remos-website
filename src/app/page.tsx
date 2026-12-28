@@ -13,6 +13,7 @@ import { Pricing } from "@/components/sections/pricing";
 import { Spotlight } from "@/components/sections/spotlight";
 import { SocialProof } from "@/components/sections/proof";
 import { ValueProps } from "@/components/sections/value";
+import { DemoVideo } from "@/components/demo-video";
 import { faqs } from "@/config/faq";
 import { plans } from "@/config/pricing";
 import { site } from "@/config/site";
@@ -61,6 +62,7 @@ export default function Home() {
         <FinalCta />
       </main>
       <Footer />
+      <DemoVideo />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
     </>
   );

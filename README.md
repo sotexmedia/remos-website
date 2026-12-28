@@ -24,7 +24,7 @@ built in code (`src/components/mockups`) with sample data and are labelled
 
 ### Pricing
 
-Prices are not final, so every plan shows "Let's talk" and links to a demo.
+Plans and prices live in `src/config/pricing.ts`; keep them in step with the app.
 To publish prices set `monthly` (and optionally `yearly`) on each plan and
 `pricingIsPlaceholder = false`. The monthly/yearly toggle appears when any
 plan has both. Add `badge: "Most popular"` to a plan only once it's true.
@@ -37,8 +37,7 @@ redeploy. See `.env.example`.
 | Variable | What it does |
 |---|---|
 | `NEXT_PUBLIC_APP_URL` | The app's address (default `https://app.remos.media`). "Log In" goes to its `/login`. |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Where "Book a Demo" emails, and the Contact link. |
-| `NEXT_PUBLIC_DEMO_URL` | Optional scheduling link (Calendly, Cal.com, ...) for "Book a Demo" instead of email. |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | The Contact link and "Or email us" line. |
 | `NEXT_PUBLIC_SITE_URL` | This site's address once it has a domain (for link previews and the sitemap). |
 | `NEXT_PUBLIC_INSTAGRAM_URL`, `_LINKEDIN_URL`, `_YOUTUBE_URL`, `_X_URL` | Footer social icons; empty ones are hidden. |
 
@@ -49,3 +48,7 @@ npm install
 npm run dev        # http://localhost:3000
 npm run typecheck && npm run lint && npm run build
 ```
+
+## Demo video
+
+"View Demo" buttons open `public/remos-demo.mp4` in a pop-up (`src/components/demo-video.tsx`); `/#demo` opens it directly. To replace the video, swap that file (H.264 MP4, made with `-movflags +faststart` so it starts playing straight away) and `public/remos-demo-poster.jpg`.

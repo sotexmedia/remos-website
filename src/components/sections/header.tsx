@@ -63,7 +63,7 @@ export function Header() {
             </Button>
           )}
           <Button href={site.links.demo} variant="secondary">
-            Book a Demo
+            View Demo
           </Button>
           <Button href={site.links.getStarted}>Get Started</Button>
         </div>
@@ -89,6 +89,7 @@ export function Header() {
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.35, ease }}
             className="overflow-y-auto border-t border-border/60 bg-night xl:hidden"
+            onClick={(e) => (e.target as HTMLElement).closest("a") && setOpen(false)}
           >
             <Container className="flex flex-col py-6">
               <nav aria-label="Mobile" className="flex flex-col">
@@ -111,7 +112,7 @@ export function Header() {
                   Get Started
                 </Button>
                 <Button href={site.links.demo} size="lg" variant="secondary">
-                  Book a Demo
+                  View Demo
                 </Button>
                 {site.links.login && (
                   <Button href={site.links.login} size="lg" variant="ghost">

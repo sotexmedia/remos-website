@@ -38,7 +38,7 @@ export function Footer() {
       title: "Company",
       links: [
         { label: "Contact", href: site.links.contact },
-        { label: "Book a Demo", href: site.links.demo },
+        { label: "View Demo", href: site.links.demo },
         ...(site.links.login ? [{ label: "Log In", href: site.links.login }] : []),
       ],
     },

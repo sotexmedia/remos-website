@@ -17,7 +17,7 @@ export function Faq() {
           align="left"
           eyebrow="FAQs"
           title="Questions, answered."
-          body="Anything else you'd like to know? Book a demo and ask us directly."
+          body="Anything else you'd like to know? Watch the full demo, or get in touch and ask us directly."
         />
         <div className="divide-y divide-border/60 border-y border-border/60">
           {faqs.map(({ q, a }, i) => {

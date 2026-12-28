@@ -1,3 +1,4 @@
+import { Play } from "lucide-react";
 import { Reveal } from "@/components/ui/motion";
 import { Button, Container } from "@/components/ui/primitives";
 import { site } from "@/config/site";
@@ -20,7 +21,7 @@ export function FinalCta() {
               Get Started
             </Button>
             <Button href={site.links.demo} size="lg" variant="secondary">
-              Book a Demo
+              <Play className="size-4 fill-current" aria-hidden /> View Demo
             </Button>
           </div>
           {site.contactEmail && (

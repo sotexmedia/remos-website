@@ -47,6 +47,6 @@ export const faqs = [
   },
   {
     q: "How do I get started?",
-    a: "Click Get Started to start your 30-day free trial, then add your services and team and share your booking page. Prefer a walkthrough first? Book a demo and we'll show you how Rem.os would work for your business.",
+    a: "Click Get Started to start your 30-day free trial, then add your services and team and share your booking page. Prefer to see it first? Watch the demo video for a five-minute walkthrough of Rem.os.",
   },
 ];

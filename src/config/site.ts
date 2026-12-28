@@ -9,9 +9,6 @@ const clean = (value: string | undefined) => (value ?? "").trim();
 const appUrl = (clean(process.env.NEXT_PUBLIC_APP_URL) || "https://app.remos.media").replace(/\/+$/, "");
 const contactEmail = clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL);
 
-const demoUrl =
-  clean(process.env.NEXT_PUBLIC_DEMO_URL) ||
-  (contactEmail ? `mailto:${contactEmail}?subject=${encodeURIComponent("Rem.os demo")}` : "#contact");
 
 export const site = {
   name: "Rem.os",
@@ -29,8 +26,8 @@ export const site = {
   links: {
     /** "Log In": the app's sign-in page. */
     login: `${appUrl}/login`,
-    /** "Book a Demo": a scheduling link, else email, else the contact section. */
-    demo: demoUrl,
+    /** "View Demo": opens the demo video in a pop-up (components/demo-video.tsx). */
+    demo: "#demo",
     /** Every "Get Started" / sign-up button goes to the app's sign-up page. */
     getStarted: "https://app.remos.media/start",
     contact: contactEmail ? `mailto:${contactEmail}` : "#contact",

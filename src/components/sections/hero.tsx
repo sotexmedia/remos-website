@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, CalendarClock, CalendarPlus, CircleDollarSign, Send } from "lucide-react";
+import { ArrowRight, CalendarClock, CalendarPlus, CircleDollarSign, Play, Send } from "lucide-react";
 import { motion } from "motion/react";
 import { DashboardMockup, Toast } from "@/components/mockups/dashboard";
 import { BrowserFrame } from "@/components/mockups/frames";
@@ -56,7 +56,7 @@ export function Hero() {
               Get Started
             </Button>
             <Button href={site.links.demo} size="lg" variant="secondary">
-              Book a Demo
+              <Play className="size-4 fill-current" aria-hidden /> View Demo
             </Button>
           </motion.div>
           <motion.p {...rise(0.3)} className="mt-6 text-sm text-fg-muted/80">
