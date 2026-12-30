@@ -11,7 +11,7 @@ export function ChatMockup() {
   return (
     <div className="flex h-[440px] text-[11px] @xl:h-[480px]">
       <aside className="glass-chrome m-2.5 mr-0 hidden w-44 shrink-0 flex-col rounded-2xl p-3 @xl:flex">
-        <p className="px-1.5 text-[10px] font-medium uppercase tracking-wider text-fg-muted/70">Channels</p>
+        <p className="px-1.5 text-[11px] font-medium text-fg-muted/70">Channels</p>
         <ul className="mt-2 space-y-0.5">
           {[
             ["general", false, 0],
@@ -32,7 +32,7 @@ export function ChatMockup() {
             </li>
           ))}
         </ul>
-        <p className="mt-5 px-1.5 text-[10px] font-medium uppercase tracking-wider text-fg-muted/70">Direct messages</p>
+        <p className="mt-5 px-1.5 text-[11px] font-medium text-fg-muted/70">Direct messages</p>
         <ul className="mt-2 space-y-1">
           {["Maya Torres", "Leo Kim", "Ana & Chris"].map((n, i) => (
             <li key={n} className="flex items-center gap-2 px-1.5 text-fg-muted">
@@ -172,13 +172,13 @@ export function RecordingMockup() {
 
       <div className="space-y-3">
         <div className="glass-card rounded-xl border p-3">
-          <p className="text-[10px] font-medium uppercase tracking-wider text-violet">Summary</p>
+          <p className="text-[11px] font-medium text-violet">Summary</p>
           <p className="mt-1.5 leading-relaxed text-fg/85">
             How to deliver a shoot: open the order, upload the edited photos, check the property website and send the delivery.
           </p>
         </div>
         <div className="glass-card rounded-xl border p-3">
-          <p className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">Chapters</p>
+          <p className="text-[11px] font-medium text-fg-muted">Chapters</p>
           <ul className="mt-1.5 space-y-1">
             {CHAPTERS.map(([t, c]) => (
               <li key={t} className="flex gap-2">
@@ -255,7 +255,7 @@ export function MarketingMockup() {
 
         <div className="glass-card rounded-xl border p-3">
           <div className="flex items-center justify-between">
-            <span className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">Instagram</span>
+            <span className="text-[11px] font-medium text-fg-muted">Instagram</span>
             <span className="text-[10px] text-accent-hover">Copy</span>
           </div>
           <Photo variant={0} className="mt-2 aspect-[4/3] rounded-md" />
@@ -273,7 +273,7 @@ function Copy({ label, meta, children }: { label: string; meta?: string; childre
   return (
     <div className="glass-card rounded-xl border p-3">
       <div className="flex items-center justify-between">
-        <span className="text-[10px] font-medium uppercase tracking-wider text-fg-muted">{label}</span>
+        <span className="text-[11px] font-medium text-fg-muted">{label}</span>
         <span className="text-[10px] text-fg-muted/70">{meta ?? <span className="text-accent-hover">Copy</span>}</span>
       </div>
       <p className="mt-1.5 leading-relaxed text-fg/90">{children}</p>

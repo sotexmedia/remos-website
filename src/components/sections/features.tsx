@@ -16,7 +16,7 @@ import {
 } from "@/components/mockups/features";
 import { ease } from "@/components/ui/motion";
 import { ScaleBox } from "@/components/ui/scale-box";
-import { Container, Glow, SectionHeading } from "@/components/ui/primitives";
+import { Container, MockupNote, SectionHeading } from "@/components/ui/primitives";
 import { cn } from "@/lib/cn";
 
 // Every claim here is something Rem.os does today. Check the app before
@@ -24,8 +24,8 @@ import { cn } from "@/lib/cn";
 const FEATURES = [
   {
     id: "booking",
-    label: "Online Booking",
-    title: "Make booking effortless.",
+    label: "Online booking",
+    title: "Agents book online, at the right price",
     body: "A booking page with your work and Google reviews up front. Agents pick a package or individual services, add the popular extras that go with it, see the live price with travel fees and discounts applied, and choose from your next openings.",
     points: ["Live prices, no quotes back and forth", "Popular add-ons suggested with each package", "Only times that fit your team's real day", "Private order pages with an agent's own prices"],
     visual: (
@@ -47,56 +47,56 @@ const FEATURES = [
   },
   {
     id: "scheduling",
-    label: "Smart Scheduling",
-    title: "Your team's schedule, perfectly organized.",
+    label: "Scheduling",
+    title: "Every shoot on a route your team can drive",
     body: "Rem.os fits every shoot into each photographer's real day: their home base, working hours and Google Maps drive times. When a booking doesn't fit, you see exactly why, in plain English.",
     points: ["Day view by photographer, with one-tap routes", "Service areas decide who covers each address", "Shoots sync to your photographers' Google Calendars"],
     visual: <ScreenVisual scene><ScheduleMockup /></ScreenVisual>,
   },
   {
     id: "orders",
-    label: "Order Management",
-    title: "Every project. Every stage. One clear view.",
+    label: "Orders",
+    title: "Every order, from requested to delivered",
     body: "Each order moves from Requested to Scheduled, Editing and Delivered, with its services, files, team chat and complete history in one place. Filter by stage to see exactly what needs you.",
     points: ["Add or remove services and the invoice follows", "Every change logged, with who made it", "Each step can trigger your CRM workflows"],
     visual: <ScreenVisual scene><OrdersMockup /></ScreenVisual>,
   },
   {
     id: "clients",
-    label: "Client Management",
-    title: "Build stronger relationships with every client.",
+    label: "Clients",
+    title: "Each client, their orders and what they owe",
     body: "Every client has a profile with their orders, invoices, what they've paid and owe, and account credit. Clients get their own portal with every order, upcoming shoot and balance due.",
     points: ["A client portal for every agent", "Custom pricing and order pages per client", "Referral codes and account credit"],
     visual: <ScreenVisual scene><ClientMockup /></ScreenVisual>,
   },
   {
     id: "delivery",
-    label: "Media Delivery",
-    title: "Deliver an experience as polished as your work.",
+    label: "Delivery",
+    title: "One link to preview, pay and download",
     body: "Send one branded link. Clients see watermarked previews, pay by card, then download everything at full size or MLS size. If something needs a tweak, they tap the photo to request a change.",
     points: ["Payment before download, automatically", "Photos, video, 3D tours and floor plans together", "Property websites in five designs"],
     visual: <ScreenVisual><GalleryMockup /></ScreenVisual>,
   },
   {
     id: "payments",
-    label: "Invoicing & Payments",
-    title: "Get paid without the back-and-forth.",
+    label: "Invoices and payments",
+    title: "Get paid without chasing",
     body: "Numbered invoices carry your logo, colors, payment instructions and terms. Clients pay by card through Stripe or print to PDF, and overdue invoices get reminders one at a time or all at once.",
     points: ["Card payments through Stripe", "Paid, unpaid and overdue at a glance", "Branded invoices that print beautifully"],
     visual: <ScreenVisual><InvoiceMockup /></ScreenVisual>,
   },
   {
     id: "team",
-    label: "Team Management",
-    title: "Keep everyone working in sync.",
+    label: "Team",
+    title: "Photographers and editors see only what they need",
     body: "Photographers get a mobile portal with today's shoots, directions, access notes and uploads straight from their phone. Editors get tasks with the files they need, and nothing they don't.",
     points: ["“On my way” texts to clients, with an ETA", "A team chat on every shoot", "Roles keep prices and client details private"],
     visual: <ScreenVisual scene><TeamMockup /></ScreenVisual>,
   },
   {
     id: "insights",
-    label: "Reporting & Insights",
-    title: "Understand your business at a glance.",
+    label: "Reports",
+    title: "Payments and shoots, month by month",
     body: "See payments collected, shoots and average revenue per shoot, month by month across the last year, alongside a dashboard of what needs your attention today.",
     points: ["Revenue and shoot trends by month", "Month-over-month change", "Dashboard numbers link to the orders behind them"],
     visual: <ScreenVisual scene><ReportsMockup /></ScreenVisual>,
@@ -138,7 +138,7 @@ export function FeatureShowcase() {
       <Container>
         <SectionHeading
           eyebrow="Features"
-          title="Everything your business runs on, finally in one place."
+          title="Eight tools for the day-to-day"
           body="Eight connected tools that replace the spreadsheets, calendars, file links and payment chasing."
         />
       </Container>
@@ -189,16 +189,17 @@ function FeatureRow({ feature: f, index }: { feature: (typeof FEATURES)[number];
     <article id={`feature-${f.id}`} className="scroll-mt-36 py-12 sm:py-20" aria-labelledby={`feature-${f.id}-title`}>
       <div className={cn("grid items-center gap-12 lg:gap-20", flip ? "lg:grid-cols-[1.15fr_0.85fr]" : "lg:grid-cols-[0.85fr_1.15fr]")}>
         <motion.div
-          initial={{ opacity: 0, x: flip ? 24 : -24 }}
-          whileInView={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease }}
+          transition={{ duration: 0.45, ease }}
           className={cn(flip && "lg:order-2")}
         >
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-hover">
-            0{index + 1} — {f.label}
+          <p className="text-sm font-medium text-accent-hover">
+            <span className="mr-2 font-mono text-fg-muted">0{index + 1}</span>
+            {f.label}
           </p>
-          <h3 id={`feature-${f.id}-title`} className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.03em] text-balance sm:text-4xl">
+          <h3 id={`feature-${f.id}-title`} className="mt-4 text-3xl font-medium leading-tight tracking-[-0.02em] text-balance sm:text-4xl">
             {f.title}
           </h3>
           <p className="mt-5 text-lg leading-relaxed text-fg-muted text-pretty">{f.body}</p>
@@ -215,17 +216,14 @@ function FeatureRow({ feature: f, index }: { feature: (typeof FEATURES)[number];
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 40, scale: 0.98 }}
-          whileInView={{ opacity: 1, y: 0, scale: 1 }}
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.9, ease, delay: 0.1 }}
+          transition={{ duration: 0.5, ease, delay: 0.05 }}
           className={cn("relative", flip && "lg:order-1")}
         >
-          <Glow className="inset-x-10 inset-y-10 bg-accent/15" />
           <div className="relative">{f.visual}</div>
-          <p className="relative mt-4 text-center font-mono text-[10px] uppercase tracking-[0.14em] text-fg-muted/50">
-            Illustrative mockup · sample data
-          </p>
+          <MockupNote className="relative mt-4" />
         </motion.div>
       </div>
     </article>

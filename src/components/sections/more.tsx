@@ -91,7 +91,7 @@ export function More() {
       <Container>
         <SectionHeading
           eyebrow="Beyond the shoot"
-          title="And a lot more, built in."
+          title="And a lot more, built in"
           body="Websites, scripts, AI retouching, editing and new ways to earn from every shoot."
         />
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -109,7 +109,7 @@ export function More() {
                   <span className="rounded-full border border-border/70 px-2.5 py-0.5 text-[11px] font-medium text-fg-muted">{plan}</span>
                 )}
               </div>
-              <h3 className="mt-4 font-semibold">{title}</h3>
+              <h3 className="mt-4 font-medium">{title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-fg-muted">{body}</p>
             </Reveal>
           ))}

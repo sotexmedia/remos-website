@@ -12,7 +12,7 @@ export const ease = [0.22, 1, 0.36, 1] as const;
 /** Fades and lifts its children into view once, as they scroll in. */
 export function Reveal({
   delay = 0,
-  y = 24,
+  y = 10,
   className,
   children,
   ...rest
@@ -22,7 +22,7 @@ export function Reveal({
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.7, delay, ease }}
+      transition={{ duration: 0.45, delay, ease }}
       className={className}
       {...rest}
     >
@@ -34,7 +34,7 @@ export function Reveal({
 /** Reveal for list items, so lists keep valid markup. */
 export function RevealItem({
   delay = 0,
-  y = 24,
+  y = 10,
   className,
   children,
   ...rest
@@ -44,7 +44,7 @@ export function RevealItem({
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.7, delay, ease }}
+      transition={{ duration: 0.45, delay, ease }}
       className={className}
       {...rest}
     >

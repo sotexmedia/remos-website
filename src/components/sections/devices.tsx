@@ -7,7 +7,7 @@ import { DashboardMockup } from "@/components/mockups/dashboard";
 import { BookingMockup, ScheduleMockup } from "@/components/mockups/features";
 import { BrowserFrame, PhoneFrame, TabletFrame } from "@/components/mockups/frames";
 import { ease } from "@/components/ui/motion";
-import { Container, Glow, MockupNote, SectionHeading } from "@/components/ui/primitives";
+import { Container, MockupNote, SectionHeading } from "@/components/ui/primitives";
 import { ScaleBox } from "@/components/ui/scale-box";
 
 function rise(delay: number, y = 50) {
@@ -22,11 +22,10 @@ function rise(delay: number, y = 50) {
 export function Devices() {
   return (
     <section className="relative overflow-hidden border-t border-border/50 bg-gradient-to-b from-deep/70 to-night py-24 sm:py-32">
-      <Glow className="left-1/2 top-1/2 h-[30rem] w-[60rem] -translate-x-1/2 bg-accent/15" />
       <Container className="relative">
         <SectionHeading
           eyebrow="Every device"
-          title="Built for the way you actually work."
+          title="At the desk, in the van, on the agent's phone"
           body="Run the business from your desk, check the day's routes on a tablet, and let agents book and download from their phones."
         />
 
@@ -74,7 +73,7 @@ export function Devices() {
             ["Your clients", "Agents book, pay and download from any device, no app to install."],
           ].map(([t, b]) => (
             <div key={t}>
-              <h3 className="font-semibold">{t}</h3>
+              <h3 className="font-medium">{t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-fg-muted">{b}</p>
             </div>
           ))}
@@ -88,7 +87,7 @@ function MobileGallery() {
   return (
     <div className="flex h-full flex-col bg-deep pt-8 text-left">
       <div className="px-4 pb-3">
-        <p className="text-[13px] font-semibold">1200 Oak Ridge Lane</p>
+        <p className="text-[13px] font-medium">1200 Oak Ridge Lane</p>
         <p className="text-[10px] text-fg-muted">32 photos · video · 3D tour</p>
       </div>
       <div className="grid flex-1 grid-cols-2 content-start gap-1 px-1.5">

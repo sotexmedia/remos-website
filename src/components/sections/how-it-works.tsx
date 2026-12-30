@@ -1,27 +1,33 @@
-import { CalendarCheck, CalendarDays, Clapperboard, Send } from "lucide-react";
 import { RevealItem } from "@/components/ui/motion";
 import { Container, SectionHeading } from "@/components/ui/primitives";
+import { cn } from "@/lib/cn";
 
+// The site's signature: the order's own status path from the app, with the
+// app's status colors (Requested, Scheduled, Editing, Delivered).
 const STEPS = [
   {
-    icon: CalendarCheck,
-    title: "Get Booked",
-    body: "Clients book their shoots through your online booking experience, with live prices and real availability.",
+    status: "Requested",
+    dot: "bg-pending",
+    title: "An agent books",
+    body: "Clients book online with live prices and only the times your team can make.",
   },
   {
-    icon: CalendarDays,
-    title: "Stay Scheduled",
-    body: "Organize appointments and coordinate your team. Every shoot lands on the right photographer's route.",
+    status: "Scheduled",
+    dot: "bg-sky",
+    title: "It lands on a route",
+    body: "The shoot goes to the right photographer, with drive times and access notes.",
   },
   {
-    icon: Clapperboard,
-    title: "Manage Production",
-    body: "Keep every project moving from shoot to finished media, with uploads, editing tasks and team chat.",
+    status: "Editing",
+    dot: "bg-violet",
+    title: "The team gets to work",
+    body: "Uploads, editing tasks and a chat on every shoot keep it moving.",
   },
   {
-    icon: Send,
-    title: "Deliver & Get Paid",
-    body: "Deliver media professionally and streamline payment collection with pay-to-download and card payments.",
+    status: "Delivered",
+    dot: "bg-ok",
+    title: "The client pays and downloads",
+    body: "One branded link with previews, card payment, and full-size and MLS downloads.",
   },
 ];
 
@@ -29,23 +35,23 @@ export function HowItWorks() {
   return (
     <section className="relative border-y border-border/50 bg-deep/50 py-24 sm:py-32">
       <Container>
-        <SectionHeading eyebrow="How it works" title="From first booking to final delivery. Simplified." />
+        <SectionHeading eyebrow="How it works" title="From first booking to final delivery" />
         <div className="relative mt-16">
-          <div aria-hidden className="absolute left-6 right-6 top-6 hidden h-px bg-gradient-to-r from-accent/0 via-accent/50 to-accent/0 md:block" />
-          <div aria-hidden className="absolute bottom-6 left-6 top-6 w-px bg-gradient-to-b from-accent/50 to-accent/0 md:hidden" />
-          <ol className="relative grid gap-10 md:grid-cols-4 md:gap-6">
-          {STEPS.map(({ icon: Icon, title, body }, i) => (
-            <RevealItem key={title} delay={i * 0.1} className="relative flex gap-5 md:block">
-                <span className="relative z-10 flex size-12 shrink-0 items-center justify-center rounded-xl border border-accent/40 bg-night text-accent-hover shadow-[0_0_30px_-6px_#438bff88]">
-                  <Icon className="size-5" />
+          <div aria-hidden className="absolute left-1.5 right-6 top-[7px] hidden h-px bg-white/10 md:block" />
+          <div aria-hidden className="absolute bottom-6 left-[7px] top-2 w-px bg-white/10 md:hidden" />
+          <ol className="relative grid gap-10 md:grid-cols-4 md:gap-8">
+            {STEPS.map(({ status, dot, title, body }, i) => (
+              <RevealItem key={status} delay={i * 0.05} className="relative flex gap-5 md:block">
+                <span className="relative z-10 mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full bg-deep md:mt-0">
+                  <span className={cn("size-2.5 rounded-full", dot)} />
                 </span>
                 <div className="md:mt-6">
-                  <p className="font-mono text-xs text-fg-muted">0{i + 1}</p>
-                  <h3 className="mt-1.5 text-lg font-semibold tracking-tight">{title}</h3>
+                  <p className="font-mono text-xs text-fg-muted">{status}</p>
+                  <h3 className="mt-2 text-lg font-medium">{title}</h3>
                   <p className="mt-2 leading-relaxed text-fg-muted">{body}</p>
                 </div>
-            </RevealItem>
-          ))}
+              </RevealItem>
+            ))}
           </ol>
         </div>
       </Container>

@@ -15,7 +15,7 @@ export function SocialProof() {
       <Container className="py-14 sm:py-16">
         <Reveal>
           <h2 id="proof-heading" className="text-center text-sm font-medium text-fg-muted">
-            Built for the businesses behind every great listing.
+            For the people who shoot the listings
           </h2>
           {customerLogos.length > 0 ? (
             <ul className="mt-10 flex flex-wrap items-center justify-center gap-x-14 gap-y-8">

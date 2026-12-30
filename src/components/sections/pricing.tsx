@@ -4,7 +4,7 @@ import { Check } from "lucide-react";
 import { motion } from "motion/react";
 import { ease } from "@/components/ui/motion";
 import { Button, Container, SectionHeading } from "@/components/ui/primitives";
-import { plans, TRIAL_DAYS, type Plan } from "@/config/pricing";
+import { plans, type Plan } from "@/config/pricing";
 import { site } from "@/config/site";
 import { cn } from "@/lib/cn";
 
@@ -14,8 +14,8 @@ export function Pricing() {
       <Container>
         <SectionHeading
           eyebrow="Pricing"
-          title="Simple pricing. Powerful possibilities."
-          body={`Every plan starts with a ${TRIAL_DAYS}-day free trial with everything included. No card needed.`}
+          title="Three plans, each with a 30-day free trial"
+          body="Everything is included during the trial, and no card is needed."
         />
 
         <div className="mx-auto mt-14 grid max-w-6xl gap-5 lg:grid-cols-3">
@@ -42,17 +42,17 @@ function PlanCard({ plan, delay }: { plan: Plan; delay: number }) {
       className={cn(
         "relative flex flex-col rounded-2xl border p-8 transition-colors duration-300",
         plan.featured
-          ? "border-accent/50 bg-gradient-to-b from-raised/80 to-card/60 shadow-[0_30px_80px_-30px_#438bff66]"
+          ? "border-accent/50 bg-raised/60 shadow-[inset_0_1px_0_rgb(255_255_255/0.08)]"
           : "border-border/70 bg-card/40 hover:border-[#35517a]",
       )}
     >
       {plan.badge && (
         <span className="absolute -top-3 left-8 rounded-full bg-accent px-3 py-1 text-xs font-medium text-white">{plan.badge}</span>
       )}
-      <h3 className="text-lg font-semibold">{plan.name}</h3>
+      <h3 className="text-lg font-medium">{plan.name}</h3>
       <p className="mt-1 text-sm text-fg-muted">{plan.audience}</p>
       <div className="mt-8 flex items-end gap-1.5">
-        <span className="text-5xl font-semibold tracking-tight">${plan.monthly}</span>
+        <span className="text-5xl font-medium tracking-tight">${plan.monthly}</span>
         <span className="mb-1.5 text-sm text-fg-muted">/ month</span>
       </div>
       <p className="mt-3 text-sm font-medium text-accent-hover">{plan.listings}</p>

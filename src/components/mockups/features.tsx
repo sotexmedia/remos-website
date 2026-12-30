@@ -224,7 +224,7 @@ export function OrdersMockup() {
         ))}
       </div>
       <Panel>
-        <div className="grid grid-cols-[1fr_auto] gap-x-3 border-b border-border/70 px-3 py-2 font-mono text-[9px] uppercase tracking-wider text-fg-muted/70 @xl:grid-cols-[2.5rem_1fr_5rem_4rem_auto]">
+        <div className="grid grid-cols-[1fr_auto] gap-x-3 border-b border-border/70 px-3 py-2 text-[10px] text-fg-muted/80 @xl:grid-cols-[2.5rem_1fr_5rem_4rem_auto]">
           <span className="hidden @xl:block">#</span>
           <span>Property</span>
           <span className="hidden @xl:block">Shoot</span>

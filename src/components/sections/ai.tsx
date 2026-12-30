@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { motion } from "motion/react";
 import { ease, Reveal } from "@/components/ui/motion";
-import { Container, Glow, MockupNote, SectionHeading } from "@/components/ui/primitives";
+import { Container, MockupNote, SectionHeading } from "@/components/ui/primitives";
 import { cn } from "@/lib/cn";
 
 // Rem.os has an MCP server (/api/mcp) and a REST API (/api/v1) with an
@@ -94,9 +94,6 @@ const TRUST = [
 export function AiSection() {
   return (
     <section id="ai" className="relative overflow-hidden border-t border-border/50 py-24 sm:py-32">
-      <div aria-hidden className="bg-grid absolute inset-0 [mask-image:radial-gradient(ellipse_60%_50%_at_70%_30%,black,transparent)]" />
-      <Glow className="right-[-10rem] top-20 h-[34rem] w-[46rem] bg-violet/15" />
-      <Glow className="left-[-12rem] bottom-0 h-[28rem] w-[40rem] bg-accent/10" />
 
       <Container className="relative">
         <div className="grid items-center gap-16 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
@@ -109,11 +106,7 @@ export function AiSection() {
             <SectionHeading
               align="left"
               className="mt-6"
-              title={
-                <>
-                  Connect Rem.os to <span className="text-gradient">any AI you use.</span>
-                </>
-              }
+              title="Connect Rem.os to the AI you already use"
               body="Rem.os works with ChatGPT, Claude and any assistant that supports the Model Context Protocol. Your AI sees your real calendar, clients and invoices, and handles the busywork when you ask in plain English."
             />
             <Reveal delay={0.1}>
@@ -151,7 +144,7 @@ export function AiSection() {
 
         <div className="mt-24">
           <Reveal className="mx-auto max-w-2xl text-center">
-            <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">What your AI can do in Rem.os</h3>
+            <h3 className="text-2xl font-medium tracking-tight sm:text-3xl">What your AI can do in Rem.os</h3>
             <p className="mt-3 text-fg-muted">The same actions as the app, with the same rules behind them.</p>
           </Reveal>
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -164,7 +157,7 @@ export function AiSection() {
                 <span className="flex size-9 items-center justify-center rounded-lg bg-violet/12 text-violet">
                   <Icon className="size-4" />
                 </span>
-                <h4 className="mt-4 font-semibold">{title}</h4>
+                <h4 className="mt-4 font-medium">{title}</h4>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-fg-muted">{body}</p>
                 <p className="mt-4 border-t border-border/60 pt-4 text-sm italic text-fg/75">{prompt}</p>
               </Reveal>
@@ -178,7 +171,7 @@ export function AiSection() {
               <span className="flex size-9 items-center justify-center rounded-lg bg-violet/12 text-violet">
                 <AudioLines className="size-4" />
               </span>
-              <h4 className="font-semibold">An assistant built in</h4>
+              <h4 className="font-medium">An assistant built in</h4>
             </div>
             <p className="mt-3 leading-relaxed text-fg-muted">
               No AI of your own? Rem.os has an assistant on every page of your office. Type, dictate or switch to talk mode and
@@ -191,7 +184,7 @@ export function AiSection() {
               <span className="flex size-9 items-center justify-center rounded-lg bg-accent/12 text-accent-hover">
                 <Workflow className="size-4" />
               </span>
-              <h4 className="font-semibold">Automations, too</h4>
+              <h4 className="font-medium">Automations, too</h4>
             </div>
             <p className="mt-3 leading-relaxed text-fg-muted">
               The same actions are an open REST API with an OpenAPI description, so n8n, Zapier, Make and ChatGPT custom actions
@@ -203,7 +196,7 @@ export function AiSection() {
               <span className="flex size-9 items-center justify-center rounded-lg bg-ok/12 text-ok">
                 <Plug className="size-4" />
               </span>
-              <h4 className="font-semibold">You stay in control</h4>
+              <h4 className="font-medium">You stay in control</h4>
             </div>
             <ul className="mt-4 space-y-3">
               {TRUST.map(({ icon: Icon, text }) => (

@@ -2,7 +2,7 @@ import { Check, Megaphone, MessagesSquare, ScreenShare, type LucideIcon } from "
 import { BrowserFrame } from "@/components/mockups/frames";
 import { ChatMockup, MarketingMockup, RecorderPill, RecordingMockup } from "@/components/mockups/spotlight";
 import { Reveal } from "@/components/ui/motion";
-import { Container, Glow, MockupNote, SectionHeading } from "@/components/ui/primitives";
+import { Container, MockupNote, SectionHeading } from "@/components/ui/primitives";
 import { cn } from "@/lib/cn";
 
 // Three tools that stand in for apps people pay for separately. Every claim
@@ -89,11 +89,10 @@ const SPOTLIGHTS: {
 export function Spotlight() {
   return (
     <section id="tools" className="relative overflow-hidden border-t border-border/50 py-24 sm:py-32">
-      <Glow className="left-1/2 top-0 h-[30rem] w-[60rem] -translate-x-1/2 bg-accent/10" />
       <Container className="relative">
         <SectionHeading
-          eyebrow="One less subscription. Or three."
-          title="Chat, recordings and marketing, built in."
+          eyebrow="In place of Slack, Loom and a copywriter"
+          title="Chat, recordings and marketing, built in"
           body="The apps your team pays for on the side are already part of Rem.os, connected to your orders, your team and your clients."
         />
 
@@ -125,7 +124,7 @@ export function Spotlight() {
                       </span>
                       <span className="text-xs font-medium text-fg-muted">{s.replaces}</span>
                     </p>
-                    <h3 id={`${s.id}-title`} className="mt-5 text-3xl font-semibold leading-tight tracking-[-0.03em] text-balance sm:text-4xl">
+                    <h3 id={`${s.id}-title`} className="mt-5 text-3xl font-medium leading-tight tracking-[-0.02em] text-balance sm:text-4xl">
                       {s.title}
                     </h3>
                     <p className="mt-5 text-lg leading-relaxed text-fg-muted text-pretty">{s.body}</p>
@@ -143,7 +142,6 @@ export function Spotlight() {
                   </Reveal>
 
                   <Reveal delay={0.1} className={cn("relative", flip && "lg:order-1")}>
-                    <Glow className="inset-x-10 inset-y-10 bg-accent/15" />
                     <div className="relative">{s.visual}</div>
                     <MockupNote className="relative mt-12" />
                   </Reveal>

@@ -28,7 +28,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 22, letterSpacing: 6, color: "#70aaff", textTransform: "uppercase" }}>{site.tagline}</div>
           <div style={{ fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, maxWidth: 1000 }}>
-            Your entire media business. One powerful platform.
+            Every shoot, from booking to paid delivery
           </div>
         </div>
         <div style={{ fontSize: 26, color: "#9dafc5" }}>Booking · Scheduling · Production · Delivery · Payments</div>

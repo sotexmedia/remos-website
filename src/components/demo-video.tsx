@@ -91,7 +91,7 @@ export function DemoVideo() {
                 <X className="size-4" />
               </button>
             </div>
-            <div className="overflow-hidden rounded-xl border border-white/10 bg-black shadow-[0_40px_120px_-30px_#000,0_20px_60px_-20px_#438bff55]">
+            <div className="overflow-hidden rounded-xl border border-white/10 bg-black shadow-[0_40px_120px_-30px_#000]">
               <video
                 src="/remos-demo.mp4"
                 poster="/remos-demo-poster.jpg"

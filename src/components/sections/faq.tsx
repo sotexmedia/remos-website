@@ -16,7 +16,7 @@ export function Faq() {
         <SectionHeading
           align="left"
           eyebrow="FAQs"
-          title="Questions, answered."
+          title="Common questions"
           body="Anything else you'd like to know? Watch the full demo, or get in touch and ask us directly."
         />
         <div className="divide-y divide-border/60 border-y border-border/60">
@@ -36,7 +36,7 @@ export function Faq() {
                     {q}
                     <span
                       className={cn(
-                        "flex size-8 shrink-0 items-center justify-center rounded-full border transition-all duration-300",
+                        "flex size-8 shrink-0 items-center justify-center rounded-full border transition-colors duration-150",
                         isOpen ? "rotate-45 border-accent/60 bg-accent/15 text-accent-hover" : "border-border text-fg-muted",
                       )}
                     >
