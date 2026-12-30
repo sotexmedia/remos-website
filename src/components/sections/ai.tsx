@@ -152,7 +152,7 @@ export function AiSection() {
               <Reveal
                 key={title}
                 delay={(i % 4) * 0.06}
-                className="group flex flex-col rounded-2xl border border-border/70 bg-card/40 p-6 transition-colors duration-300 hover:border-violet/40 hover:bg-card/70"
+                className="group flex flex-col rounded-2xl border border-border/70 bg-card/40 p-6 transition-colors duration-150 hover:border-violet/40 hover:bg-card/70"
               >
                 <span className="flex size-9 items-center justify-center rounded-lg bg-violet/12 text-violet">
                   <Icon className="size-4" />

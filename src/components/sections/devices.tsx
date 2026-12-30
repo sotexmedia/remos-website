@@ -10,12 +10,12 @@ import { ease } from "@/components/ui/motion";
 import { Container, MockupNote, SectionHeading } from "@/components/ui/primitives";
 import { ScaleBox } from "@/components/ui/scale-box";
 
-function rise(delay: number, y = 50) {
+function rise(delay: number, y = 10) {
   return {
     initial: { opacity: 0, y },
     whileInView: { opacity: 1, y: 0 },
     viewport: { once: true, margin: "-80px" },
-    transition: { duration: 1, delay, ease },
+    transition: { duration: 0.45, delay, ease },
   };
 }
 

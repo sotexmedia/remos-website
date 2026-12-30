@@ -46,8 +46,8 @@ export function ValueProps() {
 
 function Card({ icon, title, body, visual, delay }: { icon: React.ReactNode; title: string; body: string; visual: React.ReactNode; delay: number }) {
   return (
-    <Reveal delay={delay} className="group relative flex flex-col overflow-hidden rounded-2xl border border-border/70 bg-card/50 transition-colors duration-300 hover:border-[#35517a]">
-      <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+    <Reveal delay={delay} className="group relative flex flex-col overflow-hidden rounded-2xl border border-border/70 bg-card/50 transition-colors duration-150 hover:border-[#35517a]">
+      <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent opacity-0 transition-opacity duration-150 group-hover:opacity-100" />
       <div className="relative h-56 overflow-hidden border-b border-border/60 bg-deep/60 p-5 [mask-image:linear-gradient(to_bottom,black_75%,transparent)]">
         <div>{visual}</div>
       </div>

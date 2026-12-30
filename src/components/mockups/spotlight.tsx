@@ -212,7 +212,7 @@ export function RecorderPill() {
     <div className="flex items-center gap-2.5 rounded-full border border-white/10 bg-[#0a1a30]/95 py-1.5 pl-1.5 pr-3 text-[11px] shadow-[0_20px_50px_-15px_#000] backdrop-blur">
       <span className="size-9 rounded-full border-2 border-white/80 bg-gradient-to-b from-[#c9a98a] to-[#6b4f3a]" />
       <span className="flex items-center gap-1.5 font-mono text-fg">
-        <span className="size-2 animate-pulse rounded-full bg-[#f87171]" /> 01:24
+        <span className="size-2 motion-safe:animate-pulse rounded-full bg-[#f87171]" /> 01:24
       </span>
       <Mic className="size-3.5 text-fg-muted" />
       <Pause className="size-3.5 text-fg-muted" />

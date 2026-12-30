@@ -22,7 +22,7 @@ export function SocialProof() {
               {customerLogos.map((logo) => (
                 <li key={logo.name}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={logo.src} alt={logo.name} className="h-7 w-auto opacity-60 grayscale transition hover:opacity-100" />
+                  <img src={logo.src} alt={logo.name} className="h-7 w-auto opacity-60 grayscale transition-opacity hover:opacity-100" />
                 </li>
               ))}
             </ul>

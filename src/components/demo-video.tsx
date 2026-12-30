@@ -74,7 +74,7 @@ export function DemoVideo() {
             className="relative w-full max-w-5xl"
             initial={{ opacity: 0, y: 24, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 12, scale: 0.98 }}
+            exit={{ opacity: 0, y: 12, scale: 0.98, transition: { duration: 0.2, ease } }}
             transition={{ duration: 0.35, ease }}
           >
             <div className="mb-3 flex items-center justify-between gap-4">

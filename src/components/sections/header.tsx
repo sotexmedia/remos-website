@@ -33,12 +33,9 @@ export function Header() {
   }, [open]);
 
   return (
-    <motion.header
-      initial={{ y: -16, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, ease }}
+    <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
+        "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color] duration-200",
         scrolled || open ? "border-border/60 bg-night/75 backdrop-blur-xl" : "border-transparent bg-transparent",
       )}
     >
@@ -84,27 +81,23 @@ export function Header() {
         {open && (
           <motion.div
             id="mobile-menu"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "calc(100dvh - 4rem)" }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.35, ease }}
-            className="overflow-y-auto border-t border-border/60 bg-night xl:hidden"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0, transition: { duration: 0.2, ease } }}
+            exit={{ opacity: 0, y: -8, transition: { duration: 0.15, ease } }}
+            className="h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border/60 bg-night xl:hidden"
             onClick={(e) => (e.target as HTMLElement).closest("a") && setOpen(false)}
           >
             <Container className="flex flex-col py-6">
               <nav aria-label="Mobile" className="flex flex-col">
-                {nav.map((item, i) => (
-                  <motion.a
+                {nav.map((item) => (
+                  <a
                     key={item.href}
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    initial={{ opacity: 0, x: -8 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.05 + i * 0.04, duration: 0.3 }}
                     className="border-b border-border/50 py-4 text-lg font-medium"
                   >
                     {item.label}
-                  </motion.a>
+                  </a>
                 ))}
               </nav>
               <div className="mt-8 flex flex-col gap-3">
@@ -124,6 +117,6 @@ export function Header() {
           </motion.div>
         )}
       </AnimatePresence>
-    </motion.header>
+    </header>
   );
 }

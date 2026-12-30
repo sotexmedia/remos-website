@@ -23,7 +23,7 @@ export function Button({ href, variant = "primary", size = "md", arrow, classNam
     <Tag
       href={href}
       className={cn(
-        "group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-medium transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.98]",
+        "group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-medium transition-[background-color,border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.98]",
         size === "md" ? "h-9 px-4 text-sm" : "h-12 px-5 text-[15px]",
         variant === "primary" &&
           "bg-accent text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.16)] hover:bg-[#2f7bf5]",

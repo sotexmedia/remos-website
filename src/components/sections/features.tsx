@@ -154,13 +154,10 @@ export function FeatureShowcase() {
                 data-tab={f.id}
                 aria-current={active === f.id ? "true" : undefined}
                 className={cn(
-                  "relative shrink-0 rounded-lg px-2.5 py-1.5 text-[13px] transition-colors",
-                  active === f.id ? "text-fg" : "text-fg-muted hover:text-fg",
+                  "relative shrink-0 rounded-lg px-2.5 py-1.5 text-[13px] transition-colors duration-150",
+                  active === f.id ? "bg-raised/80 text-fg" : "text-fg-muted hover:text-fg",
                 )}
               >
-                {active === f.id && (
-                  <motion.span layoutId="feature-tab" className="absolute inset-0 rounded-lg bg-raised/80" transition={{ duration: 0.35, ease }} />
-                )}
                 <span className="relative">
                   <span className="mr-1.5 font-mono text-[11px] text-accent-hover">0{i + 1}</span>
                   {f.label}

@@ -35,12 +35,12 @@ export function Pricing() {
 function PlanCard({ plan, delay }: { plan: Plan; delay: number }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 24 }}
+      initial={{ opacity: 0, y: 10 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.7, delay, ease }}
+      transition={{ duration: 0.45, delay, ease }}
       className={cn(
-        "relative flex flex-col rounded-2xl border p-8 transition-colors duration-300",
+        "relative flex flex-col rounded-2xl border p-8 transition-colors duration-150",
         plan.featured
           ? "border-accent/50 bg-raised/60 shadow-[inset_0_1px_0_rgb(255_255_255/0.08)]"
           : "border-border/70 bg-card/40 hover:border-[#35517a]",

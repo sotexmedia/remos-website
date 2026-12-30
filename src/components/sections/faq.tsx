@@ -51,9 +51,8 @@ export function Faq() {
                       role="region"
                       aria-labelledby={`faq-q-${i}`}
                       initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.35, ease }}
+                      animate={{ height: "auto", opacity: 1, transition: { duration: 0.25, ease } }}
+                      exit={{ height: 0, opacity: 0, transition: { duration: 0.2, ease } }}
                       className="overflow-hidden"
                     >
                       <p className="max-w-2xl pb-6 pr-12 leading-relaxed text-fg-muted">{a}</p>
