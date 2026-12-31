@@ -6,7 +6,9 @@
 // into the browser bundle when they are written out literally like this.
 const clean = (value: string | undefined) => (value ?? "").trim();
 
-const appUrl = (clean(process.env.NEXT_PUBLIC_APP_URL) || "https://app.remos.media").replace(/\/+$/, "");
+// The app's own address is fixed here on purpose: a setting in Vercel once sent
+// "Log In" to a .vercel.app address instead.
+const appUrl = "https://app.remos.media";
 const contactEmail = clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL);
 
 
@@ -29,7 +31,7 @@ export const site = {
     /** "View Demo": opens the demo video in a pop-up (components/demo-video.tsx). */
     demo: "#demo",
     /** Every "Get Started" / sign-up button goes to the app's sign-up page. */
-    getStarted: "https://app.remos.media/start",
+    getStarted: `${appUrl}/start`,
     contact: contactEmail ? `mailto:${contactEmail}` : "#contact",
   },
 

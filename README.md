@@ -36,7 +36,6 @@ redeploy. See `.env.example`.
 
 | Variable | What it does |
 |---|---|
-| `NEXT_PUBLIC_APP_URL` | The app's address (default `https://app.remos.media`). "Log In" goes to its `/login`. |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | The Contact link and "Or email us" line. |
 | `NEXT_PUBLIC_SITE_URL` | This site's address once it has a domain (for link previews and the sitemap). |
 | `NEXT_PUBLIC_INSTAGRAM_URL`, `_LINKEDIN_URL`, `_YOUTUBE_URL`, `_X_URL` | Footer social icons; empty ones are hidden. |
