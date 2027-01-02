@@ -132,7 +132,7 @@ export function AiSection() {
                   </li>
                 ))}
               </ol>
-              <p className="mt-4 text-sm text-fg-muted">The AI connector, API and webhooks are part of the Studio plan, and of every free trial.</p>
+              <p className="mt-4 text-sm text-fg-muted">The AI connector and API are part of the Studio plan, and of every free trial. Webhooks to your CRM are in every plan.</p>
             </Reveal>
           </div>
 

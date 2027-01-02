@@ -34,7 +34,7 @@ const TOOLS: { icon: LucideIcon; title: string; body: string; plan?: string }[] 
   {
     icon: WandSparkles,
     title: "AI photo retouching",
-    body: "One-tap virtual twilight and rain away. Remove things by name, like “the trash cans”, or expand a photo to a new shape instead of cropping it.",
+    body: "One-tap virtual twilight and rain away. Remove things by name, like “the trash cans”, or expand a photo to a new shape instead of cropping it. 100 to 500 edits a month, depending on your plan.",
   },
   {
     icon: SlidersHorizontal,
@@ -70,13 +70,11 @@ const TOOLS: { icon: LucideIcon; title: string; body: string; plan?: string }[] 
     icon: Gift,
     title: "Referral program",
     body: "Every client gets a code and a share link. Friends get a discount on their shoot, and the referrer earns account credit once it's done.",
-    plan: "Team",
   },
   {
     icon: AtSign,
     title: "Your own web address and email",
     body: "Booking pages, galleries and invoices on your own address, like book.youragency.com, and emails sent from your own domain.",
-    plan: "Studio",
   },
   {
     icon: MessagesSquare,

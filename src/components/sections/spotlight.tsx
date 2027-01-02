@@ -69,7 +69,7 @@ const SPOTLIGHTS: {
     icon: Megaphone,
     label: "Marketing Studio",
     replaces: "Listing copy, done",
-    plan: "Team and Studio plans",
+    plan: "Every plan",
     title: "Listing copy, written from the photos.",
     body: "Once a shoot is delivered, Marketing Studio writes the headline, MLS description, full description, Instagram, Facebook, TikTok and LinkedIn posts, and an email, in English and in Spanish. Edit anything and copy it, and your agents can open the same marketing kit from their portal.",
     points: [

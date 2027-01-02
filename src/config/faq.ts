@@ -31,11 +31,11 @@ export const faqs = [
   },
   {
     q: "How much does Rem.os cost?",
-    a: "Solo is $79 a month with 30 listings included, then $5 for each extra listing. Team is $197 a month and Studio is $349 a month, both with unlimited listings. A listing counts once, the first time its order is delivered. Every plan starts with a 30-day free trial with everything included, and no card is needed.",
+    a: "Solo is $79 a month with 30 listings included, then $5 for each extra listing. Team is $197 a month and Studio is $349 a month, both with unlimited listings. A listing counts once, the first time its order is delivered. Every plan includes the marketing kit, referrals, reports, webhooks and your own domain. Team adds video scripts and recording transcripts, and Studio adds the AI assistant and the API. AI photo edits are 100, 250 or 500 a month. Every plan starts with a 30-day free trial with everything included, and no card is needed.",
   },
   {
     q: "Does Rem.os help with marketing, not just delivery?",
-    a: "Yes. Every delivered shoot gets a property website, in a branded version and an unbranded one for the MLS. On Team and Studio, Marketing Studio writes the listing's headline, MLS description, social posts and email from the photos, in English and Spanish, and the script writer drafts listing videos and social reels in your own house style.",
+    a: "Yes. Every delivered shoot gets a property website, in a branded version and an unbranded one for the MLS. On every plan, Marketing Studio writes the listing's headline, MLS description, social posts and email from the photos, in English and Spanish. On Team and Studio, the script writer also drafts listing videos and social reels in your own house style.",
   },
   {
     q: "Do I still need Slack or Loom?",
